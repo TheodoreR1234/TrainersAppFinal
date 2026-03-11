@@ -32,7 +32,7 @@ type AuthContextType = {
   navigationFrozen: boolean;
 };
 
-const AuthContext = createContext<AuthContextType | undefined>(undefined);
+export const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 const IMPERSONATION_KEY = "locomotivate_impersonation";
 const NAVIGATION_FREEZE_MS = 1000;
